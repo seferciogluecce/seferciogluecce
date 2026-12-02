@@ -1,12 +1,50 @@
 # Hi, I'm Ece 👋
 
-Game Developer & Researcher working with **Unity, C#, Python**, and **AI-assisted development**.
+I'm a computer engineer and game & interactive software developer working across games, creative technology and mobile applications.
 
-I enjoy building interactive systems, development tools, and experimental projects, with a focus on practical problem-solving and iterative development.
+I enjoy exploring ideas, building reusable systems and solving technical challenges through systematic experimentation, rapid prototyping and iterative development.
 
-Recently completed **7 Tools in 7 Days**, an open-source Unity development challenge featuring seven tools originally created while developing Fitness Crossing. Each tool has its own GitHub repository and development story.
+My current work explores how AI-native development can support software engineering and creative production, with an emphasis on maintainability, functional testing and user experience.
 
 [Portfolio](https://gamedev.ecenazsefer.workers.dev) · [LinkedIn](https://www.linkedin.com/in/ece-naz-sefercioğlu)
+
+## Technical Focus
+
+**Core Technologies**
+
+Unity, C#, Python
+
+**Game & Interactive Development**
+
+Gameplay systems, editor tooling, procedural generation, XR/VR, computer vision
+
+**Software Engineering**
+
+Reusable systems, modular design, functional testing, debugging, version control
+
+**AI-Native Development**
+
+Coding agents, context management, reusable agent instructions, iterative workflows
+
+**Creative Technology**
+
+Rapid prototyping, interaction design, UI/UX iteration, multimodal AI workflows
+
+## 7 Tools in 7 Days
+
+During four months of solo development on **Fitness Crossing**, a collection of small Unity utilities emerged from practical production needs.
+
+**7 Tools in 7 Days** became a challenge to extract, refine, document, and open-source seven of these tools as standalone projects. Each release includes the tool's source code, documentation, and a devlog article sharing the development process.
+
+| Day | Tool | Devlog Article |
+| --- | --- | --- |
+| **Day 1** | [**Parent From Bounds**](https://github.com/seferciogluecce/parent-from-bounds) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-1-parent-from) |
+| **Day 2** | [**Separate Mesh Bodies**](https://github.com/seferciogluecce/separate-mesh-bodies) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-2-separate) |
+| **Day 3** | [**Brick Wall Generator**](https://github.com/seferciogluecce/brick-wall-generator) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-3-brick-wall) |
+| **Day 4** | [**Particle System Context Previewer**](https://github.com/seferciogluecce/particle-system-context-previewer) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-4-particle) |
+| **Day 5** | [**Object Layout Tool**](https://github.com/seferciogluecce/object-layout-tool) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-5-object-layout) |
+| **Day 6** | [**DOTween Selection Animation Previewer**](https://github.com/seferciogluecce/dotween-selection-animation-previewer) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-6-dotween-selection) |
+| **Day 7** | [**Wave Object Distributor**](https://github.com/seferciogluecce/wave-object-distributor) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-7-wave-object) |
 
 ## Selected Projects
 
@@ -51,19 +89,3 @@ Recently completed **7 Tools in 7 Days**, an open-source Unity development chall
     </td>
   </tr>
 </table>
-
-## 7 Tools in 7 Days
-
-During four months of solo development on **Fitness Crossing**, a collection of small Unity utilities emerged from practical production needs.
-
-**7 Tools in 7 Days** became a challenge to extract, refine, document, and open-source seven of these tools as standalone projects. Each release includes the tool's source code, documentation, and a devlog article sharing the development process.
-
-| Day | Tool | Devlog Article |
-| --- | --- | --- |
-| **Day 1** | [**Parent From Bounds**](https://github.com/seferciogluecce/parent-from-bounds) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-1-parent-from) |
-| **Day 2** | [**Separate Mesh Bodies**](https://github.com/seferciogluecce/separate-mesh-bodies) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-2-separate) |
-| **Day 3** | [**Brick Wall Generator**](https://github.com/seferciogluecce/brick-wall-generator) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-3-brick-wall) |
-| **Day 4** | [**Particle System Context Previewer**](https://github.com/seferciogluecce/particle-system-context-previewer) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-4-particle) |
-| **Day 5** | [**Object Layout Tool**](https://github.com/seferciogluecce/object-layout-tool) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-5-object-layout) |
-| **Day 6** | [**DOTween Selection Animation Previewer**](https://github.com/seferciogluecce/dotween-selection-animation-previewer) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-6-dotween-selection) |
-| **Day 7** | [**Wave Object Distributor**](https://github.com/seferciogluecce/wave-object-distributor) | [Article Link](https://ecesefercioglu.substack.com/p/7-tools-in-7-days-day-7-wave-object) |
